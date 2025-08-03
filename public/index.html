@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - MY FITNESS</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: url('https://img.freepik.com/premium-photo/illustration-fitness-equipments-design-background_916191-36299.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 360px;
+      text-align: center;
+    }
+
+    .brand {
+      font-size: 32px;
+      font-weight: bold;
+      color: #1877f2;
+      margin-bottom: 30px;
+    }
+
+    form {
+      text-align: left;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      color: #333;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      background-color: #1877f2;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .login-box button:hover {
+      background-color: #155dc1;
+    }
+
+    .forgot {
+      margin-top: 10px;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .forgot a {
+      color: #1877f2;
+      text-decoration: none;
+    }
+
+    .divider {
+      margin: 20px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .create-account-link {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background-color: #1877f2;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    .create-account-link:hover {
+      background: #155dc1;
+    }
+
+    @media screen and (max-width: 400px) {
+      .login-box {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <div class="brand">MY FITNESS</div>
+
+    <!-- Connected to backend -->
+    <form action="/login" method="POST">
+      <div class="form-group">
+        <label for="email">Email or Phone Number</label>
+        <input type="text" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+
+      <button type="submit">Log In</button>
+    </form>
+
+    <div class="forgot">
+      <a href="#">Forgotten password?</a>
+    </div>
+
+    <div class="divider"></div>
+
+    <a href="signup.html" class="create-account-link">Create New Account</a>
+  </div>
+
+</body>
+</html>
